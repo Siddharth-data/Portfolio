@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Siddharth S — Data Engineering &amp; Full-Stack Development</title>
+<meta name="description" content="Explore six projects by Siddharth S, from order pipelines and analytics dashboards to multilingual AI tools and mobile apps.">
+<style>
+*{box-sizing:border-box}
+:root{--ink:#182624;--accent:#af390d;--line:#c9ccc3}
+body{margin:auto;background:#f7f7ef;color:var(--ink);font:17px/1.55 Arial,sans-serif;width:min(1120px,90%)}
+a{color:inherit;text-decoration:none}
+a:hover,summary:hover{color:var(--accent);text-decoration:underline;text-underline-offset:5px}
+nav,header,footer,.heading,.links,.brand{display:flex;align-items:center;justify-content:space-between;gap:22px}
+nav{padding:21px 0;border-bottom:1px solid var(--line);font-size:15px;font-weight:bold}
+.brand{margin-right:auto;font-size:21px;letter-spacing:-1px;gap:9px}
+.brand:before{content:"";background:repeating-linear-gradient(90deg,#e95823 0 6px,transparent 6px 9px);width:24px;height:23px;transform:skew(-20deg);margin-left:4px}
+header{padding:65px 0 75px}
+header section{flex:1}
+img{width:41%}
+small,aside{font: bold 12px/1.6 'Courier New',monospace;letter-spacing:1.3px;text-transform:uppercase;color:var(--accent)}
+h1,h2,h3{line-height:1.04;letter-spacing:-.055em;margin:0}
+h1{font-size:clamp(56px,8vw,108px);margin:16px 0 20px}
+span{color:#e95520}
+p{color:#45544f}
+header p{font-size:clamp(19px,1.7vw,23px);max-width:560px;line-height:1.45}
+.links{justify-content:flex-start;font-size:15px;font-weight:bold;margin-top:28px}
+.button{background:var(--ink);color:white;border-radius:7px;padding:14px 21px}
+.button:hover{color:white;background:var(--accent);text-decoration:none}
+.heading{padding:27px 0;border-top:2px solid;align-items:baseline}
+h2{font-size:clamp(36px,4vw,56px)}
+main{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+article{background:white;border:1px solid #dedfd7;border-radius:15px;padding:clamp(22px,3vw,38px);display:flex;flex-direction:column}
+article:first-child{background:#e3eee7}
+article:nth-child(2){background:#fbe6d8}
+h3{font-size:clamp(28px,3vw,39px);margin-top:24px}
+article p{margin:14px 0 19px}
+aside{color:#47504d;letter-spacing:.3px;text-transform:none;font-size:13px;margin-bottom:24px}
+details{margin-top:auto;border-top:1px solid #17232130;padding-top:15px}
+summary{cursor:pointer;font-size:15px;font-weight:bold}
+article .links{margin-top:20px;flex-wrap:wrap}
+article a:first-child{color:var(--accent)}
+footer{margin:70px 0 32px;border-top:2px solid;padding:45px 0;flex-wrap:wrap}
+footer p{max-width:530px}
+@media(max-width:760px){main{grid-template-columns:1fr}header{padding:48px 0;display:block;position:relative}img{display:none}nav{gap:15px;font-size:14px}.brand{font-size:18px}small{font-size:11px}.heading{gap:8px}.heading small{letter-spacing:0}footer{margin-top:42px}.links{gap:16px}}
+</style></head>
+<body>
+<nav><a class="brand" href="#">Siddharth S</a><a href="#work">Work</a><a href="https://github.com/Siddharth-data">GitHub ↗</a><a href="#contact">Contact</a></nav>
+<header><section>
+<small>Data engineer / Full-stack developer</small>
+<h1>Siddharth S<span>.</span></h1>
+<p>I build data pipelines, dashboards and apps. My work ranges from tracking orders across cloud systems to helping creators write in Tanglish.</p>
+<div class="links"><a class="button" href="#work">Explore projects ↓</a><a href="mailto:datacoding597@gmail.com">Get in touch ↗</a></div>
+</section><img src="orbit.svg" alt=""></header>
+<div class="heading" id="work"><h2>Project index</h2><small>06 projects</small></div>
+<main>
+<article><small>01 / AI writing tool</small><h3>ScriptLab</h3><p>Creators can test the opening of a Reel or Short, spot confusing lines and refine the script in Tamil, Tanglish or English.</p><aside>React · FastAPI · Supabase · pgvector · Qwen</aside><details><summary>Try the story workshop</summary><p>Choose Tanglish and Comedy, then open Contradiction. Read the setup and punchline aloud to hear how a pause changes the joke. The public preview demonstrates the workflow. Live model feedback requires local setup.</p></details><div class="links">
+<a href="https://siddharth-data.github.io/scriptlab-live/">Open demo ↗</a>
+<a href="https://github.com/Siddharth-data/scriptlab">View code ↗</a>
+</div></article>
+<article><small>02 / Mobile app</small><h3>Roomed</h3><p>Room seekers compare rent, routines and living preferences. Hosts review people who have already expressed interest in their room.</p><aside>Expo · Node.js · PostgreSQL · Redis</aside><details><summary>Try both sides of a match</summary><p>Use the prefilled answers to skip to matches. Like Maya’s profile and open her dashboard to see how a host reviews and selects a roommate.</p></details><div class="links">
+<a href="https://siddharth-data.github.io/roomed/">Open demo ↗</a>
+<a href="https://github.com/Siddharth-data/roomed">View code ↗</a>
+</div></article>
+<article><small>03 / Data engineering · Private code</small><h3>Orders Intelligence Platform</h3><p>An order pipeline captures new, changed and deleted records for reporting. Operators can ask which tasks failed or whether records are missing.</p><aside>Airflow · Spark · Delta Lake · BigQuery · Looker Studio</aside><details><summary>How the pipeline handles retries</summary><p>The pipeline tracks changes in PostgreSQL and processes them in Spark. Event IDs help identify duplicates, and version checks keep older updates from overwriting newer ones when a batch runs again.</p></details><div class="links">
+<a href="mailto:datacoding597@gmail.com?subject=Orders%20platform%20walkthrough">Request a walkthrough ↗</a>
+</div></article>
+<article><small>04 / Text analytics</small><h3>Sentiment Explorer</h3><p>Filter text by sentiment, pick a word from the word cloud and read a summary of the records that mention it.</p><aside>Python · Streamlit · Plotly · Transformers</aside><details><summary>How the filters work</summary><p>The sentiment filter narrows the records before the dashboard counts words. Selecting a term narrows the set again, so the summary focuses on the topic and sentiment you chose.</p></details><div class="links">
+<a href="https://sentiment-analysis-3005.streamlit.app/">Open demo ↗</a>
+<a href="https://github.com/Siddharth-data/Streamlit-app">View code ↗</a>
+</div></article>
+<article><small>05 / Education</small><h3>Student Quiz</h3><p>Students sign in, answer questions in a personalized order and submit responses through a browser.</p><aside>Python · Streamlit · JSON</aside><details><summary>How quiz sessions work</summary><p>The app assigns a question order to each username, tracks answers during the session and saves responses to a JSON file for review.</p></details><div class="links">
+<a href="https://github.com/Siddharth-data/Quiz_app">View code ↗</a>
+</div></article>
+<article><small>06 / Backend development</small><h3>Orders API</h3><p>Developers can test an order list with generated data and choose how many records to request.</p><aside>Python · FastAPI · pandas · Faker</aside><details><summary>Example request</summary><p>GET /orders?limit=5 requests five sample orders. Generated records let a developer work on the consuming app without needing customer data.</p></details><div class="links">
+<a href="https://github.com/Siddharth-data/fastapi-azure-app">View code ↗</a>
+</div></article>
+</main>
+<footer id="contact"><div><h2>Let’s talk<span>.</span></h2>
+<p>Have a freelance project or a role in mind? Tell me what you’re building, where you need help and your timeline.</p></div>
+<a class="button" href="mailto:datacoding597@gmail.com">datacoding597@gmail.com ↗</a></footer>
+</body></html>
