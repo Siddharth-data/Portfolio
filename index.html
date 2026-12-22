@@ -42,34 +42,44 @@ article a:first-child{color:var(--accent)}
 footer{margin:70px 0 32px;border-top:2px solid;padding:45px 0;flex-wrap:wrap}
 footer p{max-width:530px}
 @media(max-width:760px){main{grid-template-columns:1fr}header{padding:48px 0;display:block;position:relative}img{display:none}nav{gap:15px;font-size:14px}.brand{font-size:18px}small{font-size:11px}.heading{gap:8px}.heading small{letter-spacing:0}footer{margin-top:42px}.links{gap:16px}}
+.hint,output,select{font:14px/1.5 Arial,sans-serif}
+select{max-width:100%;padding:7px;border-radius:5px}
+output{display:block;padding:14px;background:#fff;margin-top:12px}
 </style></head>
 <body>
 <nav><a class="brand" href="#">Siddharth S</a><a href="#work">Work</a><a href="https://github.com/Siddharth-data">GitHub ↗</a><a href="#contact">Contact</a></nav>
 <header><section>
 <small>Data engineer / Full-stack developer</small>
 <h1>Siddharth S<span>.</span></h1>
-<p>I build data pipelines, dashboards and apps. My work ranges from tracking orders across cloud systems to helping creators write in Tanglish.</p>
+<p>I build data pipelines, apps and Shopify storefronts. My work ranges from tracking orders across cloud systems to helping creators write in Tanglish.</p>
 <div class="links"><a class="button" href="#work">Explore projects ↓</a><a href="mailto:datacoding597@gmail.com">Get in touch ↗</a></div>
 </section><img src="orbit.svg" alt=""></header>
 <div class="heading" id="work"><h2>Project index</h2><small>06 projects</small></div>
 <main>
-<article><small>01 / AI writing tool</small><h3>ScriptLab</h3><p>Creators can test the opening of a Reel or Short, spot confusing lines and refine the script in Tamil, Tanglish or English.</p><aside>React · FastAPI · Supabase · pgvector · Qwen</aside><details><summary>Try the story workshop</summary><p>Choose Tanglish and Comedy, then open Contradiction. Read the setup and punchline aloud to hear how a pause changes the joke. The public preview demonstrates the workflow. Live model feedback requires local setup.</p></details><div class="links">
+<article><small>01 / Data engineering</small><h3>Orders Intelligence Platform</h3><p>An order pipeline captures new, changed and deleted records for reporting. Operators can ask which tasks failed or whether records are missing.</p><aside>Airflow · Spark · BigQuery · LangGraph · Qwen3</aside><details><summary>How the pipeline handles retries</summary><p>The pipeline tracks changes in PostgreSQL and processes them in Spark. Event IDs help identify duplicates, and version checks keep older updates from overwriting newer ones when a batch runs again.</p></details><div class="links">
+<a href="https://colab.research.google.com/github/Siddharth-data/orders-intelligence-platform/blob/main/demo.ipynb">Run agent in Colab ↗</a>
+<a href="https://github.com/Siddharth-data/orders-intelligence-platform#system-architecture">Architecture ↗</a><a href="https://github.com/Siddharth-data/orders-intelligence-platform">View code ↗</a>
+</div><p class="hint">In Colab, sign in and choose Runtime → Run all. Setup downloads several GB to the cloud runtime. Edit the last question to query sample orders.</p>
+<details><summary>Preview sample data here</summary>
+<p>Explore the same example records without running the AI model.</p>
+<label>Check <select id="check"><option>Failed tasks · demo-01</option><option>Pipeline status · demo-02</option><option>Order completeness · May 1, 2026</option></select></label>
+<output id="result" aria-live="polite"></output></details></article>
+<article><small>02 / Shopify development</small><h3>Quills &amp; Spills</h3>
+<p>I built this jewellery store from theme customization through checkout. Shoppers can browse fashion and bridal collections, explore product details and pay online.</p>
+<aside>Shopify · Liquid · HTML · CSS · Analytics</aside>
+<details><summary>What I delivered</summary><p>I customized the Shopify theme with Liquid, HTML and CSS, uploaded products, organized the catalog and configured payments. I also set up analytics so the store owner could track shopping activity after launch.</p></details>
+<div class="links"><a href="https://quillsandspills.in/">Visit storefront ↗</a></div></article>
+<article><small>03 / AI writing tool</small><h3>ScriptLab</h3><p>Creators can test the opening of a Reel or Short, spot confusing lines and refine the script in Tamil, Tanglish or English.</p><aside>React · FastAPI · Supabase · pgvector · Qwen</aside><details><summary>Try the story workshop</summary><p>Choose Tanglish and Comedy, then open Contradiction. Read the setup and punchline aloud to hear how a pause changes the joke. The public preview demonstrates the workflow. Live model feedback requires local setup.</p></details><div class="links">
 <a href="https://siddharth-data.github.io/scriptlab-live/">Open demo ↗</a>
 <a href="https://github.com/Siddharth-data/scriptlab">View code ↗</a>
 </div></article>
-<article><small>02 / Mobile app</small><h3>Roomed</h3><p>Room seekers compare rent, routines and living preferences. Hosts review people who have already expressed interest in their room.</p><aside>Expo · Node.js · PostgreSQL · Redis</aside><details><summary>Try both sides of a match</summary><p>Use the prefilled answers to skip to matches. Like Maya’s profile and open her dashboard to see how a host reviews and selects a roommate.</p></details><div class="links">
+<article><small>04 / Mobile app</small><h3>Roomed</h3><p>Room seekers compare rent, routines and living preferences. Hosts review people who have already expressed interest in their room.</p><aside>Expo · Node.js · PostgreSQL · Redis</aside><details><summary>Try both sides of a match</summary><p>Use the prefilled answers to skip to matches. Like Maya’s profile and open her dashboard to see how a host reviews and selects a roommate.</p></details><div class="links">
 <a href="https://siddharth-data.github.io/roomed/">Open demo ↗</a>
 <a href="https://github.com/Siddharth-data/roomed">View code ↗</a>
 </div></article>
-<article><small>03 / Data engineering · Private code</small><h3>Orders Intelligence Platform</h3><p>An order pipeline captures new, changed and deleted records for reporting. Operators can ask which tasks failed or whether records are missing.</p><aside>Airflow · Spark · Delta Lake · BigQuery · Looker Studio</aside><details><summary>How the pipeline handles retries</summary><p>The pipeline tracks changes in PostgreSQL and processes them in Spark. Event IDs help identify duplicates, and version checks keep older updates from overwriting newer ones when a batch runs again.</p></details><div class="links">
-<a href="mailto:datacoding597@gmail.com?subject=Orders%20platform%20walkthrough">Request a walkthrough ↗</a>
-</div></article>
-<article><small>04 / Text analytics</small><h3>Sentiment Explorer</h3><p>Filter text by sentiment, pick a word from the word cloud and read a summary of the records that mention it.</p><aside>Python · Streamlit · Plotly · Transformers</aside><details><summary>How the filters work</summary><p>The sentiment filter narrows the records before the dashboard counts words. Selecting a term narrows the set again, so the summary focuses on the topic and sentiment you chose.</p></details><div class="links">
+<article><small>05 / Text analytics</small><h3>Sentiment Explorer</h3><p>Filter text by sentiment, pick a word from the word cloud and read a summary of the records that mention it.</p><aside>Python · Streamlit · Plotly · Transformers</aside><details><summary>How the filters work</summary><p>The sentiment filter narrows the records before the dashboard counts words. Selecting a term narrows the set again, so the summary focuses on the topic and sentiment you chose.</p></details><div class="links">
 <a href="https://sentiment-analysis-3005.streamlit.app/">Open demo ↗</a>
 <a href="https://github.com/Siddharth-data/Streamlit-app">View code ↗</a>
-</div></article>
-<article><small>05 / Education</small><h3>Student Quiz</h3><p>Students sign in, answer questions in a personalized order and submit responses through a browser.</p><aside>Python · Streamlit · JSON</aside><details><summary>How quiz sessions work</summary><p>The app assigns a question order to each username, tracks answers during the session and saves responses to a JSON file for review.</p></details><div class="links">
-<a href="https://github.com/Siddharth-data/Quiz_app">View code ↗</a>
 </div></article>
 <article><small>06 / Backend development</small><h3>Orders API</h3><p>Developers can test an order list with generated data and choose how many records to request.</p><aside>Python · FastAPI · pandas · Faker</aside><details><summary>Example request</summary><p>GET /orders?limit=5 requests five sample orders. Generated records let a developer work on the consuming app without needing customer data.</p></details><div class="links">
 <a href="https://github.com/Siddharth-data/fastapi-azure-app">View code ↗</a>
@@ -78,4 +88,17 @@ footer p{max-width:530px}
 <footer id="contact"><div><h2>Let’s talk<span>.</span></h2>
 <p>Have a freelance project or a role in mind? Tell me what you’re building, where you need help and your timeline.</p></div>
 <a class="button" href="mailto:datacoding597@gmail.com">datacoding597@gmail.com ↗</a></footer>
-</body></html>
+<script>
+const check = document.querySelector('#check');
+function preview(){
+  const source=[101,102,103], warehouse=[101,102,104];
+  const difference=(a,b)=>a.filter(id=>!b.includes(id)).join(', ');
+  document.querySelector('#result').textContent=[
+    'demo-01 failed at load_orders.',
+    'demo-02 succeeded. No failed tasks.',
+    'Completed orders: missing '+difference(source,warehouse)+', unexpected '+difference(warehouse,source)+'. Both shipped orders match.'
+  ][check.selectedIndex];
+}
+check.onchange=preview;
+preview();
+</script></body></html>
