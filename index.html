@@ -67,14 +67,53 @@ article{min-width:0}
 #experience strong{color:var(--ink)}
 @media(max-width:760px){#experience{grid-template-columns:1fr;gap:14px}#experience p{font-size:17px}nav{flex-wrap:wrap}}
 @media(max-width:510px){nav .brand{width:100%;justify-content:flex-start}}
+.career{margin-top:64px}
+.career .heading{flex-wrap:wrap}
+.record{display:grid;grid-template-columns:29% 1fr;gap:25px;padding:28px 0;border-top:1px solid var(--line)}
+.record h3{margin:0;font-size:27px;letter-spacing:-.035em;line-height:1.2}
+.record ul{padding-left:20px;margin:12px 0 0;color:#45544f}
+.record li+li{margin-top:7px}
+.record li::marker{color:var(--accent)}
+.record p{margin:5px 0 0}
+.download{font-size:15px;font-weight:bold}
+.paper{display:none}
+@media(max-width:760px){.record{grid-template-columns:1fr;gap:6px;padding:20px 0}.record h3{font-size:22px}.career{margin-top:38px}header .links{flex-wrap:wrap}}
+@page{size:A4;margin:14mm 15mm}
+@media print{
+*{print-color-adjust:exact;-webkit-print-color-adjust:exact}
+body{width:100%;font:10pt/1.36 Arial,sans-serif;background:white}
+nav,header .links,details,#agent,.download,footer div{display:none}
+.paper{display:flex;justify-content:space-between;font-weight:bold;font-size:10pt}
+header{padding:12pt 0}header img{display:block;width:19%}
+h1{font-size:40pt;margin:6pt 0}header p,#experience p{font-size:11pt;line-height:1.35;margin:0}
+#experience{padding:11pt 0;grid-template-columns:22% 1fr;gap:8pt}
+#experience h2,h2{font-size:18pt}
+.heading{padding:10pt 0}small{font-size:8pt}
+main{display:block}
+article,article:first-child,article:nth-child(2){padding:10pt 12pt;margin:0 0 6pt;border:0;background:#f1f5ef;border-radius:6pt;display:grid;grid-template-columns:1fr auto;gap:3pt;break-inside:avoid}
+article:nth-child(2n){background:#fff2e9}
+article small,article p,article aside{grid-column:1/-1;margin:0}
+article h3{font-size:15pt;letter-spacing:-.03em;margin:0}
+article .links{grid-row:2;grid-column:2;margin:0;font-size:9pt;gap:9pt}
+aside{font-size:8pt}
+#history{break-before:page;margin:0}
+#history .paper{padding-bottom:12pt}
+#education{margin-top:8pt}
+.record{padding:9pt 0;grid-template-columns:24% 1fr;gap:12pt;break-inside:avoid}
+.record h3{font-size:13pt}
+.record ul{margin-top:5pt;padding-left:12pt}
+.record li+li{margin-top:4pt}
+footer{display:none}
+footer .button{padding:0;color:var(--accent);background:none}
+}
 </style></head>
 <body>
 <nav><a class="brand" href="#">Siddharth S</a><a href="#experience">Experience</a><a href="#agent">Try agent</a><a href="https://github.com/Siddharth-data">GitHub ↗</a><a href="#contact">Contact</a></nav>
-<header><section>
+<div class="paper"><a href="https://siddharth-data.github.io/Portfolio/">Siddharth S · Online portfolio ↗</a><a href="mailto:datacoding597@gmail.com">datacoding597@gmail.com</a></div><header><section>
 <small>Data engineer / Full-stack developer</small>
 <h1>Siddharth S<span>.</span></h1>
 <p>I build data pipelines, apps and Shopify storefronts. My work ranges from tracking orders across cloud systems to helping creators write in Tanglish.</p>
-<div class="links"><a class="button" href="#work">Explore projects ↓</a><a href="mailto:datacoding597@gmail.com">Get in touch ↗</a></div>
+<div class="links"><a class="button" href="#work">Explore projects ↓</a><a href="mailto:datacoding597@gmail.com">Get in touch ↗</a><a class="download" href="Siddharth-S-Portfolio.pdf" download>Download portfolio PDF ↓</a></div>
 </section><img src="orbit.svg" alt=""></header>
 <section id="experience" aria-labelledby="experience-title">
 <h2 id="experience-title">Experience</h2>
@@ -111,6 +150,33 @@ article{min-width:0}
 <a href="https://github.com/Siddharth-data/Streamlit-app">View code ↗</a>
 </div></article>
 </main>
+<section id="history" class="career">
+<div class="paper"><a href="https://siddharth-data.github.io/Portfolio/">Siddharth S · Online portfolio ↗</a><a href="mailto:datacoding597@gmail.com">datacoding597@gmail.com</a></div>
+<div class="heading"><h2>Work experience</h2><a class="download" href="Siddharth-S-Portfolio.pdf" download>Download portfolio PDF ↓</a></div>
+<div class="record"><small>Current role</small><div>
+<h3>Consultant · Big Four firm</h3>
+<ul><li>I maintain about 150 pipelines and scripts that supply reports to outsourcing partners.</li>
+<li>I built a tool that checks reporting scripts and metrics for anomalies. It helped reduce support tickets and reported issues by 15%.</li>
+<li>I automated validation and updated SQL queries and tables as reporting requirements changed, reducing manual effort by 10%.</li></ul></div></div>
+<div class="record"><small>Customer support</small><div>
+<h3>Data Analyst Specialist 3 · Uber</h3>
+<ul><li>I built Power BI, Looker and Streamlit dashboards for customer support teams and used statistical models and machine learning to support operational planning.</li>
+<li>I automated data transfers from Hive to Google Cloud Storage with Airflow and processed records using Dataflow, Kafka, Spark and BigQuery.</li>
+<li>I built an AI assistant for Jira ticket resolution and wrote Python automations that cut data access time by 20%.</li></ul></div></div>
+<div class="record"><small>Jul 2024 – Aug 2025</small><div>
+<h3>Associate Data Analyst · Holiday Inn Club Vacations</h3>
+<ul><li>I worked with data engineers to move a reporting model from TSW to Azure using Data Factory, Databricks and Microsoft Fabric. The new Power BI reports improved report accessibility by 30%.</li>
+<li>I used conversation data to build alerts for emerging trends and automated reporting with Power Automate, cutting data retrieval and processing time by 25%.</li></ul></div></div>
+<div class="record"><small>Mar 2019 – Sep 2022</small><div>
+<h3>Associate · Amazon</h3>
+<ul><li>I built dashboards for Kindle product teams and analyzed experiments and publishing trends with SQL, Python, Power BI and QuickSight.</li>
+<li>I worked on publishing data pipelines using AWS Glue, Redshift and Databricks, helping reduce project costs by 20%. I also led Python automation projects that improved team productivity by 25%.</li></ul></div></div>
+</section>
+<section id="education" class="career">
+<div class="heading"><h2>Education</h2></div>
+<div class="record"><small>Apr 2023 – Nov 2023</small><div><h3>Post Graduate Program in Data Science and Engineering</h3><p>Statistics, mathematics, machine learning and deep learning</p></div></div>
+<div class="record"><small>2014 – 2018</small><h3>Bachelor of Engineering in Computer Science</h3></div>
+</section>
 <footer id="contact"><div><h2>Let’s talk<span>.</span></h2>
 <p>Have a freelance project or a role in mind? Tell me what you’re building, where you need help and your timeline.</p></div>
 <a class="button" href="mailto:datacoding597@gmail.com">datacoding597@gmail.com ↗</a></footer>
