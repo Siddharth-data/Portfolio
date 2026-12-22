@@ -61,15 +61,25 @@ article{min-width:0}
 #agent details{margin-top:12px}
 #agent summary{font-size:14px}
 @media(max-width:420px){nav{gap:9px;font-size:12px}.brand{font-size:16px}.brand:before{display:none}}
+#experience{display:grid;grid-template-columns:1fr 2fr;gap:28px;border-top:2px solid;padding:34px 0;align-items:baseline}
+#experience h2{font-size:clamp(32px,3.4vw,44px)}
+#experience p{margin:0;font-size:19px;line-height:1.6}
+#experience strong{color:var(--ink)}
+@media(max-width:760px){#experience{grid-template-columns:1fr;gap:14px}#experience p{font-size:17px}nav{flex-wrap:wrap}}
+@media(max-width:510px){nav .brand{width:100%;justify-content:flex-start}}
 </style></head>
 <body>
-<nav><a class="brand" href="#">Siddharth S</a><a href="#agent">Try agent</a><a href="https://github.com/Siddharth-data">GitHub ↗</a><a href="#contact">Contact</a></nav>
+<nav><a class="brand" href="#">Siddharth S</a><a href="#experience">Experience</a><a href="#agent">Try agent</a><a href="https://github.com/Siddharth-data">GitHub ↗</a><a href="#contact">Contact</a></nav>
 <header><section>
 <small>Data engineer / Full-stack developer</small>
 <h1>Siddharth S<span>.</span></h1>
 <p>I build data pipelines, apps and Shopify storefronts. My work ranges from tracking orders across cloud systems to helping creators write in Tanglish.</p>
 <div class="links"><a class="button" href="#work">Explore projects ↓</a><a href="mailto:datacoding597@gmail.com">Get in touch ↗</a></div>
 </section><img src="orbit.svg" alt=""></header>
+<section id="experience" aria-labelledby="experience-title">
+<h2 id="experience-title">Experience</h2>
+<p>I currently work at a <strong>Big Four firm</strong> whose name I keep confidential. Before that, I spent about four years working on data and web products across <strong>Holiday Inn</strong> and <strong>Uber</strong>.</p>
+</section>
 <div class="heading" id="work"><h2>Project index</h2><small>05 projects</small></div>
 <main>
 <article><small>01 / Data engineering</small><h3>Orders Intelligence Platform</h3><p>An order pipeline captures new, changed and deleted records for reporting. Operators can ask which tasks failed or whether records are missing.</p><aside>Airflow · Spark · BigQuery · LangGraph · Qwen3</aside><section id="agent" aria-label="Orders agent">
