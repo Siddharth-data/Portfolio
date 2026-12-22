@@ -42,12 +42,28 @@ article a:first-child{color:var(--accent)}
 footer{margin:70px 0 32px;border-top:2px solid;padding:45px 0;flex-wrap:wrap}
 footer p{max-width:530px}
 @media(max-width:760px){main{grid-template-columns:1fr}header{padding:48px 0;display:block;position:relative}img{display:none}nav{gap:15px;font-size:14px}.brand{font-size:18px}small{font-size:11px}.heading{gap:8px}.heading small{letter-spacing:0}footer{margin-top:42px}.links{gap:16px}}
-.hint,output,select{font:14px/1.5 Arial,sans-serif}
-select{max-width:100%;padding:7px;border-radius:5px}
-output{display:block;padding:14px;background:#fff;margin-top:12px}
+button,input{font:inherit;border:1px solid #97aaa2;border-radius:8px;padding:10px;color:inherit;background:white;min-width:0}
+button{cursor:pointer;font-weight:bold}
+button:hover{border-color:#182624;background:#eff7eb}
+button:disabled{opacity:.6;cursor:wait}
+#agent{background:#f8fcf8;padding:16px;border-radius:12px;margin:18px 0;font-size:15px;min-width:0}
+#agent p{margin:5px 0 12px;font-size:14px}
+#agent button{font-size:14px}
+#agent form,.suggest{display:flex;gap:6px;margin:12px 0}
+.suggest{flex-wrap:wrap}
+.suggest button{border-radius:20px;padding:6px 10px}
+#agent input{flex:1;font-size:16px}
+#agent form button{background:#182624;color:white}
+#log{max-height:285px;overflow:auto;overflow-wrap:anywhere;white-space:pre-wrap}
+#log div{background:#e3eee7;padding:10px;border-radius:9px;margin:6px 0;width:fit-content}
+#log .question{margin-left:auto;background:#203c36;color:white}
+article{min-width:0}
+#agent details{margin-top:12px}
+#agent summary{font-size:14px}
+@media(max-width:420px){nav{gap:9px;font-size:12px}.brand{font-size:16px}.brand:before{display:none}}
 </style></head>
 <body>
-<nav><a class="brand" href="#">Siddharth S</a><a href="#work">Work</a><a href="https://github.com/Siddharth-data">GitHub ↗</a><a href="#contact">Contact</a></nav>
+<nav><a class="brand" href="#">Siddharth S</a><a href="#agent">Try agent</a><a href="https://github.com/Siddharth-data">GitHub ↗</a><a href="#contact">Contact</a></nav>
 <header><section>
 <small>Data engineer / Full-stack developer</small>
 <h1>Siddharth S<span>.</span></h1>
@@ -56,14 +72,17 @@ output{display:block;padding:14px;background:#fff;margin-top:12px}
 </section><img src="orbit.svg" alt=""></header>
 <div class="heading" id="work"><h2>Project index</h2><small>06 projects</small></div>
 <main>
-<article><small>01 / Data engineering</small><h3>Orders Intelligence Platform</h3><p>An order pipeline captures new, changed and deleted records for reporting. Operators can ask which tasks failed or whether records are missing.</p><aside>Airflow · Spark · BigQuery · LangGraph · Qwen3</aside><details><summary>How the pipeline handles retries</summary><p>The pipeline tracks changes in PostgreSQL and processes them in Spark. Event IDs help identify duplicates, and version checks keep older updates from overwriting newer ones when a batch runs again.</p></details><div class="links">
-<a href="https://colab.research.google.com/github/Siddharth-data/orders-intelligence-platform/blob/main/demo.ipynb">Run agent in Colab ↗</a>
+<article><small>01 / Data engineering</small><h3>Orders Intelligence Platform</h3><p>An order pipeline captures new, changed and deleted records for reporting. Operators can ask which tasks failed or whether records are missing.</p><aside>Airflow · Spark · BigQuery · LangGraph · Qwen3</aside><section id="agent" aria-label="Orders agent">
+<strong>Ask the orders agent</strong>
+<p>Sample data · May 1, 2026 · No sign-in</p>
+<div class="suggest"><button>What failed?</button><button>Compare runs</button><button>Any missing orders?</button></div>
+<div id="log" role="log" aria-label="Conversation"></div>
+<form><input aria-label="Question about sample orders" placeholder="Ask about demo-01 or demo-02" required maxlength="300" autocomplete="off"><button>Ask ↑</button></form>
+<p id="mode" role="status">Quick mode uses rule-based checks in your browser.</p>
+<details><summary>Enable Qwen3 for natural language</summary><p>Optional download of about 1.5 GB. Requires WebGPU. Questions stay on this device. This browser version uses the project’s sample data.</p><button id="load">Load Qwen3 1.7B</button></details>
+</section><details><summary>How the pipeline handles retries</summary><p>The pipeline tracks changes in PostgreSQL and processes them in Spark. Event IDs help identify duplicates, and version checks keep older updates from overwriting newer ones when a batch runs again.</p></details><div class="links">
 <a href="https://github.com/Siddharth-data/orders-intelligence-platform#system-architecture">Architecture ↗</a><a href="https://github.com/Siddharth-data/orders-intelligence-platform">View code ↗</a>
-</div><p class="hint">In Colab, sign in and choose Runtime → Run all. Setup downloads several GB to the cloud runtime. Edit the last question to query sample orders.</p>
-<details><summary>Preview sample data here</summary>
-<p>Explore the same example records without running the AI model.</p>
-<label>Check <select id="check"><option>Failed tasks · demo-01</option><option>Pipeline status · demo-02</option><option>Order completeness · May 1, 2026</option></select></label>
-<output id="result" aria-live="polite"></output></details></article>
+</div></article>
 <article><small>02 / Shopify development</small><h3>Quills &amp; Spills</h3>
 <p>I built this jewellery store from theme customization through checkout. Shoppers can browse fashion and bridal collections, explore product details and pay online.</p>
 <aside>Shopify · Liquid · HTML · CSS · Analytics</aside>
@@ -88,17 +107,4 @@ output{display:block;padding:14px;background:#fff;margin-top:12px}
 <footer id="contact"><div><h2>Let’s talk<span>.</span></h2>
 <p>Have a freelance project or a role in mind? Tell me what you’re building, where you need help and your timeline.</p></div>
 <a class="button" href="mailto:datacoding597@gmail.com">datacoding597@gmail.com ↗</a></footer>
-<script>
-const check = document.querySelector('#check');
-function preview(){
-  const source=[101,102,103], warehouse=[101,102,104];
-  const difference=(a,b)=>a.filter(id=>!b.includes(id)).join(', ');
-  document.querySelector('#result').textContent=[
-    'demo-01 failed at load_orders.',
-    'demo-02 succeeded. No failed tasks.',
-    'Completed orders: missing '+difference(source,warehouse)+', unexpected '+difference(warehouse,source)+'. Both shipped orders match.'
-  ][check.selectedIndex];
-}
-check.onchange=preview;
-preview();
-</script></body></html>
+<script type="module" src="orders.js"></script></body></html>
