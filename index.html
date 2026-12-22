@@ -78,6 +78,10 @@ article{min-width:0}
 .download{font-size:15px;font-weight:bold}
 .paper{display:none}
 @media(max-width:760px){.record{grid-template-columns:1fr;gap:6px;padding:20px 0}.record h3{font-size:22px}.career{margin-top:38px}header .links{flex-wrap:wrap}}
+#skills p{margin:0;padding:14px 0;border-top:1px solid var(--line)}
+#skills strong{color:var(--ink);display:inline-block;width:31%}
+@media screen and (min-width:761px){#skills p{display:grid;grid-template-columns:31% 1fr}#skills strong{width:auto}}
+@media(max-width:760px){#skills strong{display:block;width:auto}}
 @page{size:A4;margin:14mm 15mm}
 @media print{
 *{print-color-adjust:exact;-webkit-print-color-adjust:exact}
@@ -99,10 +103,15 @@ aside{font-size:8pt}
 #history{break-before:page;margin:0}
 #history .paper{padding-bottom:12pt}
 #education{margin-top:8pt}
-.record{padding:9pt 0;grid-template-columns:24% 1fr;gap:12pt;break-inside:avoid}
+.record{padding:6pt 0;grid-template-columns:21% 1fr;gap:12pt;break-inside:avoid}
+.record small{letter-spacing:.4px}
 .record h3{font-size:13pt}
 .record ul{margin-top:5pt;padding-left:12pt}
 .record li+li{margin-top:4pt}
+#skills{margin-top:8pt;break-inside:avoid}
+#skills .heading,#education .heading{padding:6pt 0}
+#skills p{padding:1pt 0;border:0}
+#skills strong{display:inline;width:auto}
 footer{display:none}
 footer .button{padding:0;color:var(--accent);background:none}
 }
@@ -176,6 +185,14 @@ footer .button{padding:0;color:var(--accent);background:none}
 <div class="heading"><h2>Education</h2></div>
 <div class="record"><small>Apr 2023 – Nov 2023</small><div><h3>Post Graduate Program in Data Science and Engineering</h3><p>Statistics, mathematics, machine learning and deep learning</p></div></div>
 <div class="record"><small>2014 – 2018</small><h3>Bachelor of Engineering in Computer Science</h3></div>
+</section>
+<section id="skills" class="career">
+<div class="heading"><h2>Technical Skills</h2></div>
+<p><strong>Cloud platforms</strong> Amazon Redshift (AWS), AWS Glue, Azure Data Factory, Google BigQuery</p>
+<p><strong>Data engineering</strong> Databricks, Apache Airflow</p>
+<p><strong>Programming and web</strong> Python, SQL, JavaScript, React</p>
+<p><strong>Artificial intelligence</strong> Agentic AI, Retrieval-Augmented Generation (RAG)</p>
+<p><strong>Business intelligence</strong> Microsoft Power BI, Tableau, Looker</p>
 </section>
 <footer id="contact"><div><h2>Let’s talk<span>.</span></h2>
 <p>Have a freelance project or a role in mind? Tell me what you’re building, where you need help and your timeline.</p></div>
